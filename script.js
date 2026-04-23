@@ -38,7 +38,7 @@ function convertCurrency(amount, prince, symbol) {
         try {
             //Calculando dimamicamente os valores
             description.textContent = `${symbol}1,00 = R$${prince.toString().replace(".", ", ")}`;
-            var resultAmount = amount * USD;
+            var resultAmount = amount * prince;
             result.textContent = `R$${resultAmount.toFixed(2).toString().replace(".", ",")} `;
 
             //Aplica a classe que exibe o footer para mostrar o resultado.
